@@ -18,7 +18,7 @@ def nombre_commandes(ventes: list[dict]) -> int:
 
 def panier_moyen(ventes: list[dict]) -> float:
     """Panier moyen : chiffre d'affaires divisé par le nombre de commandes."""
-    commandes = len(ventes)
+    commandes = nombre_commandes(ventes)
     if commandes == 0:
         return 0.0
     return round(chiffre_affaires(ventes) / commandes, 2)
