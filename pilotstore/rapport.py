@@ -15,7 +15,7 @@ from pilotstore.indicateurs import (
     panier_moyen,
 )
 
-TITRE = "Tableau de bord PilotStore — Ventes T1 2026"
+TITRE = "Tableau de bord PilotStore — Ventes T1 2026 (validé)"
 DOSSIER_SORTIE = RACINE / "public"
 
 
